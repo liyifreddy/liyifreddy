@@ -15,7 +15,7 @@ First author · RSS 2026 Workshop (non-archival) · [OpenReview](https://openrev
 | Project | Work |
 | --- | --- |
 | [RARE26](https://github.com/liyifreddy/rare26-frozen-readout) | Early neoplasia detection in Barrett's esophagus: frozen GastroNet backbone, a 4096-parameter closed-form readout and a CPU-only inference container. [Technical report](https://github.com/liyifreddy/rare26-frozen-readout/blob/main/REPORT.md) · [DOI](https://doi.org/10.5281/zenodo.22728882) |
-| NeurIPS 2026 RoboSyn Challenge | Solo entrant; worked with ACT, vision-language-action models and world-action models. Three [PRs merged into EmbodiChain](https://github.com/DexForce/EmbodiChain/pulls?q=is%3Apr+is%3Amerged+author%3Aliyifreddy). |
+| [NeurIPS 2026 RoboSyn Challenge](https://github.com/liyifreddy/NeurIPS2026-RoboSynChallenge-Final-Round-Submission) | Solo entrant; worked with ACT, vision-language-action models and world-action models. Three [PRs merged into EmbodiChain](https://github.com/DexForce/EmbodiChain/pulls?q=is%3Apr+is%3Amerged+author%3Aliyifreddy). |
 
 ## Open source
 
