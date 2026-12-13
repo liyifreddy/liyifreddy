@@ -19,9 +19,11 @@ First author · RSS 2026 Workshop (non-archival) · [OpenReview](https://openrev
 
 ## Open source
 
-I built these tools while running research experiments with coding agents:
+I built these tools while running research experiments with coding agents. All four are on PyPI.
 
 - [wombat-gate](https://github.com/liyifreddy/wombat-gate): queues Git commits from sessions sharing a working tree, with each commit limited to named paths.
-- [dingo-pack](https://github.com/liyifreddy/dingo-pack): schedules heavy jobs on one machine with memory limits, and saves and restores coding sessions after a crash.
+- [dingo-pack](https://github.com/liyifreddy/dingo-pack): admits heavy jobs on one machine under memory limits and flags processes stuck in the kernel.
+- [boobook-watch](https://github.com/liyifreddy/boobook-watch): keeps unattended GPU job chains on rented machines moving, and reports when one stops.
+- [shepherd-dispatch](https://github.com/liyifreddy/shepherd-dispatch): runs several CLI coding agents in tmux from one operator agent, with an inbox and resume after restarts.
 
 [Website](https://yili-dev.com) · [Google Scholar](https://scholar.google.com/citations?user=Ffr3i_YAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yi-li-dev/) · [Hugging Face](https://huggingface.co/liyifreddy)
